@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="DataSourcePerFileMappings">
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/3d2c2794-e173-43b0-bf89-45ed74a42c76/Selects.sql" value="3d2c2794-e173-43b0-bf89-45ed74a42c76" />
+    <file url="file://$APPLICATION_CONFIG_DIR$/consoles/db/3d2c2794-e173-43b0-bf89-45ed74a42c76/console.sql" value="3d2c2794-e173-43b0-bf89-45ed74a42c76" />
+    <file url="file://$PROJECT_DIR$/exercitii_facebook.sql" value="3d2c2794-e173-43b0-bf89-45ed74a42c76" />
+  </component>
+</project>
